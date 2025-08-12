@@ -1,0 +1,1064 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #2b2b2b;
+    background-color: #f0f0f6;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+.pfx-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 38px 96px;
+    background: white;
+    box-shadow: 4px 0px 10px rgba(47, 122, 249, 0.1);
+    height: 152px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+}
+.pfx-logo {
+    width: 158px;
+    height: 76px;
+}
+.pfx-nav-menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.pfx-nav-link {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    line-height: 100%;
+    transition: all 0.3s ease;
+}
+.pfx-nav-link.pfx-active {
+    background: #ffb400;
+    border-radius: 5px;
+}
+.pfx-nav-link:hover:not(.pfx-active) {
+    background: rgba(255, 180, 0, 0.1);
+}
+
+/* Hero Section */
+.pfx-banner-container {
+    position: relative;
+    align-items: center;
+    display: flex; 
+    justify-content: space-between;
+}
+.pfx-human-img{
+    margin-top: 80px;
+    display: flex;
+    justify-content: flex-end;
+}
+.pfx-human-img img {
+    height: 550px;
+    width: 808px;
+}
+.pfx-main-banner {
+    background-color: white;
+    position: relative;
+    height: 630px;
+    margin-top: 152px;
+    overflow: hidden;
+}
+.pfx-banner-decor {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+.pfx-decoration {
+    position: absolute;
+    width: 23px;
+    height: 22px;
+    border: 2px solid;
+    border-radius: 50%;
+}
+.pfx-decoration-square {
+    position: absolute;
+    width: 23px;
+    height: 22px;
+    border: 2px solid;
+}
+.pfx-polygon-decor {
+    position: absolute;
+    bottom: 35px;
+    right: 103px;
+    width: 20px;
+    height: 16px;
+    z-index: 10;
+    background: url('./assets/hero_page/triangle.png') center/contain no-repeat;
+}
+.pfx-decoration-1 {
+    top: 70px;
+    left: 822px;
+    border-color: rgba(54, 255, 51, 0.8);
+}
+.pfx-decoration-2 {
+    top: 569px;
+    left: 126px;
+    border-color: rgba(54, 255, 51, 0.8);
+}
+.pfx-decoration-3 {
+    z-index: 10;
+    transform: rotate(25deg);
+    top: 450px;
+    left: 535px;
+    border-color: rgba(51, 109, 255, 0.8);
+}
+.pfx-decoration-5 {
+    top: 40px;
+    left: 57px;
+    border-color: rgba(255, 194, 51, 0.8);
+}
+.pfx-decoration-6 {
+    top: 97px;
+    left: 1365px;
+    border-color: rgba(255, 194, 51, 0.8);
+    transform: rotate(24.8deg);
+}
+.pfx-decoration-7 {
+    z-index: 10;
+    top: 513px;
+    left: 877px;
+    border-color: rgba(255, 194, 51, 0.8);
+}
+.pfx-banner-content {
+    padding-top: 0px;
+    padding-left: 100px;
+    width: 726px;
+}
+.pfx-banner-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.24;
+    margin-bottom: 70px;
+}
+.pfx-banner-title .pfx-highlight {
+    color: #ffb400;
+}
+.pfx-banner-desc {
+    font-size: 16px;
+    color: #767676;
+    line-height: 1.5;
+    margin-bottom: 100px;
+    max-width: 601px;
+}
+.pfx-hire-btn {
+    background: #ffb400;
+    color: #000;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.pfx-hire-btn img {
+    height: 10.37px;
+    width: 10.67px;
+}
+.pfx-btn{
+  scroll-behavior: smooth;
+}
+.pfx-hire-btn:hover {
+    background: #e6a200;
+    transform: translateY(-2px);
+}
+
+/* Section Headers */
+.pfx-section-header {
+    text-align: center;
+    margin-bottom: 45px;
+    max-width: 654px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.pfx-section-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #000;
+}
+.pfx-section-header p {
+    font-size: 15px;
+    color: #767676;
+    line-height: 1.6;
+}
+
+/* Projects Section */
+.pfx-projects-section {
+    padding: 64px 98px;
+    max-width: 1550px;
+    margin: 0 auto;
+}
+.pfx-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+    margin-bottom: 45px;
+}
+.pfx-project-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.pfx-project-card:hover {
+    transform: translateY(-5px);
+}
+.pfx-project-image {
+    width: 100%;
+    height: 256px;
+    object-fit: cover;
+}
+.pfx-project-content {
+    padding: 16px;
+}
+.pfx-project-title {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #000;
+}
+.pfx-project-description {
+    font-size: 14px;
+    color: #767676;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.pfx-project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.pfx-project-tag {
+    background: #efefef;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 50px;
+    padding: 4px 14px;
+    font-size: 13px;
+    color: #000;
+}
+
+
+/* Testimonials Section */
+.pfx-testimonials-section {
+    width: 1550px;
+    padding: 64px 0;
+    text-align: center;
+}
+.pfx-testimonials-container {
+    width: 94%;
+    margin: auto;
+    position: relative;
+    padding: 0 60px;
+    overflow: hidden;
+    margin-right: 60px;
+}
+.pfx-testimonials-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding: 10px 0;
+}
+.pfx-testimonial-card {
+    width: 340px;
+    height: 327px;
+    flex: 0 0 auto;
+    background: white;
+    padding: 24px;
+    scroll-snap-align: start;
+    display: flex;
+    justify-content:start;
+    align-items: start;
+    flex-direction: column; 
+}
+.pfx-testimonials-carousel::-webkit-scrollbar {
+    display: none;
+}
+.pfx-testimonial-rating {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+.pfx-testimonial-rating img {
+    width: 18px;
+    height: 18px;
+    margin-right: 4px;
+}
+.pfx-testimonial-title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: #000;
+}
+.pfx-testimonial-content {
+    font-size: 15px;
+    color: #767676;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    text-align: start;
+}
+.pfx-testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.pfx-author-avatar {
+    width: 88px;
+    height: 81px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.pfx-author-info h4 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 4px;
+}
+.pfx-author-info p {
+    font-size: 15px;
+    color: #767676;
+}
+.pfx-carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    position: relative;
+    z-index: 2;
+}
+.pfx-indicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ffde8d;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.pfx-indicator.pfx-active {
+    background: #ffb400;
+}
+.pfx-carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ffb400;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 3;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+.pfx-carousel-nav:hover {
+    background-color: #e6a200;
+}
+.pfx-carousel-nav.pfx-prev {
+    left: 0px;
+}
+.pfx-carousel-nav.pfx-next {
+    right: 0px;
+}
+
+/* Contact Section */
+.pfx-contact-section {
+    width: 1530px;
+    padding: 64px 98px;
+}
+.pfx-contact-container {
+    display: flex;
+    gap: 32px;
+    margin: 0 auto;
+}
+.pfx-contact-form-section {
+    flex: 1;
+    width: 846px;
+}
+.pfx-contact-form-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 45px;
+    color: #000;
+}
+.pfx-contact-form {
+    background: white;
+    padding: 36px;
+}
+.pfx-form-group {
+    margin-bottom: 22px;
+}
+.pfx-form-group label {
+    display: block;
+    font-size: 18px;
+    font-weight: 500;
+    color: #767676;
+    margin-bottom: 8px;
+}
+.pfx-form-group input,
+.pfx-form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #f0f0f6;
+    border-radius: 5px;
+    background: #f0f0f6;
+    font-family: inherit;
+    font-size: 16px;
+    size-adjust: none;
+}
+.pfx-form-group textarea{
+    resize: none;
+    overflow-y: auto;
+}
+.pfx-form-group input:focus,
+.pfx-form-group textarea:focus {
+    outline: none;
+    border-color: #ffb400;
+}
+.pfx-submit-btn {
+    background: #ffb400;
+    color: #000;
+    border: none;
+    padding: 16px 24px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.pfx-submit-btn:hover {
+    background: #e6a200;
+}
+.pfx-contact-info-section {
+    width: 373px;
+}
+.pfx-contact-info-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 19px;
+    color: #000;
+    margin-bottom: 45px;
+}
+.pfx-contact-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+.pfx-contact-card {
+    background: white;
+    padding: 22px 20px;
+    min-height: 211px;
+    width: 100%;
+    position: relative;
+}
+.pfx-contact-icon {
+    width: 40px;
+    height: 40px;
+    background: #ffb400;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 30px;
+}
+.pfx-contact-icon img {
+    width: 18px;
+    height: 18px;
+}
+.pfx-contact-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.pfx-contact-item:last-child {
+    margin-bottom: 0;
+}
+.pfx-contact-item .pfx-label {
+    font-size: 18px;
+    font-weight: 500;
+    color: #767676;
+}
+.pfx-contact-item .pfx-value {
+    font-size: 15px;
+    color: #767676;
+    text-align: right;
+}
+
+/* Footer */
+.pfx-footer {
+    background: transparent;
+    padding-bottom: 20px;
+}
+.pfx-footer-logo {
+    width: 970px;
+    height: 144px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto 45px;
+}
+.pfx-footer-image{
+    height: 144px;
+    width: 140px;
+}
+.pfx-footer-content {
+    background: #f0f0f6;
+    padding: 45px 98px 0;
+}
+.pfx-footer-brand-logo {
+    width: 158px;
+    height: 76px;
+    margin-bottom: 50px;
+}
+.pfx-footer-content > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.pfx-footer-logo-section {
+    width: 177px;
+}
+.pfx-ratings {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.pfx-rating-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.pfx-rating-1 {
+    width: 91px;
+    height: 40px;
+}
+.pfx-rating-2 {
+    width: 73px;
+    height: 41px;
+}
+.pfx-rating-3 {
+    width: 76px;
+    height: 41px;
+}
+.pfx-rating-item p {
+    font-size: 12px;
+    color: #767676;
+    line-height: 1.5;
+}
+.pfx-footer-links {
+    display: flex;
+    gap: 170px;
+}
+.pfx-footer-column h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 20px;
+}
+.pfx-footer-column ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.pfx-footer-column ul li {
+    font-size: 16px;
+    color: #000;
+    line-height: 1.5;
+}
+.pfx-footer-column ul li a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.pfx-footer-column ul li a:hover {
+    color: #ffb400;
+}
+.pfx-social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.pfx-linkedin {
+    width: 100px;
+    height: 25px;
+}
+.pfx-instagram {
+    width: 125px;
+    height: 25px;
+}
+.pfx-facebook {
+    width: 107px;
+    height: 25px;
+}
+.pfx-footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    padding: 16px 0;
+    font-size: 15px;
+    color: #767676;
+}
+.pfx-copyright-icon {
+    font-size: 24px;
+}
+
+/* Modal Overlay */
+.pfx-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(17, 17, 17, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  padding: 1rem;
+  transition: opacity 0.3s ease;
+}
+.pfx-modal.pfx-hidden {
+  display: none;
+}
+.pfx-modal-content {
+  background-color: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease-in-out;
+}
+.pfx-close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  z-index: 10;
+}
+.pfx-close-btn:hover {
+  transform: scale(1.2);
+  color: #000000;
+}
+body.pfx-modal-open {
+  overflow: hidden;
+}
+#pfx-modal-body {
+  padding-top: 1rem;
+}
+#pfx-modal-body img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+#pfx-modal-body h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+  color: #222;
+  font-weight: 600;
+}
+#pfx-modal-body p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsiveness in Large tablets (<=1200px) */
+@media screen and (max-width: 1200px) {
+  .pfx-projects-section, .pfx-contact-section, .pfx-footer-content {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  .pfx-footer-logo {
+    width: 100%;
+    max-width: 770px;
+    height: auto;
+  }
+  .pfx-footer-image { 
+    height: 90px; 
+    width: 90px;
+  }
+  .pfx-main-banner,
+  .pfx-testimonials-section {
+    padding: 0;
+  }
+  .pfx-testimonials-section {
+    width: 100%;
+    max-width: 100vw;
+    padding: 40px 0;
+  }
+}
+
+/* Responsiveness in Medium tablets and smaller desktops (<=1024px) */
+@media screen and (max-width: 1024px) {
+  .pfx-navbar {
+    flex-direction: column;
+    padding: 18px 20px 10px 20px;
+    height: auto;
+    gap: 14px;
+  }
+  .pfx-nav-menu {
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 8px;
+  }
+  .pfx-logo {
+    width: 135px;
+    height: 50px;
+  }
+  .pfx-banner-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding: 0 24px;
+    gap: 14px;
+  }
+  .pfx-banner-content,
+  .pfx-human-img {
+    padding-left: 0;
+    width: 100%;
+    max-width: 820px;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .pfx-banner-title {
+    font-size: 34px;
+    margin-bottom: 38px;
+  }
+  .pfx-banner-desc {
+    margin-bottom: 48px;
+  }
+  .pfx-human-img img {
+    width: 80vw;
+    max-width: 364px;
+    max-height: 320px;
+    margin: 0 auto;
+  }
+  .pfx-projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+  .pfx-project-card {
+    min-width: 0;
+  }
+  .pfx-testimonials-carousel{
+    margin-left: 20px;
+    width: 400px;
+  }
+  .pfx-testimonial-card {
+    margin-right: 10px;
+    width: 300px;
+    height: auto;
+    min-width: 160px;
+  }
+  .pfx-contact-container {
+    flex-direction: column;
+    gap: 40px;
+    align-items: stretch;
+  }
+  .pfx-contact-form-section,
+  .pfx-contact-info-section {
+    width: 100%;
+    max-width: 100%;
+  }
+  .pfx-footer-logo {
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 550px;
+    gap: 14px;
+    height: auto;
+  }
+  .pfx-footer-content>div, .pfx-footer-content {
+    flex-direction: column;
+    gap: 34px;
+    align-items: center;
+    text-align: center;
+  }
+  .pfx-footer-links {
+    flex-direction: column;
+    gap: 42px;
+  }
+}
+
+/* Responsiveness in Phones and small devices (<= 767px) */
+@media screen and (max-width: 767px) {
+  .pfx-navbar {
+    padding: 14px 10px;
+    flex-direction: row;
+    justify-content: space-between;
+    height: auto;
+    gap: 8px;
+  }
+  .pfx-logo {
+    width: 110px;
+    height: 34px;
+  }
+  .pfx-nav-menu {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+    align-items: center;
+  }
+  .pfx-main-banner {
+    margin-top: 0px;
+    height: 400px;
+    padding: 18px 0;
+  }
+  .pfx-banner-container {
+    flex-direction: column-reverse;
+    gap: 2px;
+    padding: 0 6vw;
+  }
+  .pfx-banner-content, .pfx-human-img {
+    width: 100%;
+    max-width: 100vw;
+    min-width: 0;
+    padding: 0;
+    margin: 0 auto;
+    text-align: left;
+  }
+  .pfx-banner-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+  .pfx-banner-desc {
+    font-size: 13px;
+    margin-bottom: 28px;
+    max-width: 100vw;
+  }
+  .pfx-hire-btn {
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 4px;
+  }
+  .pfx-human-img img {
+    max-width: 230px;
+    max-height: 170px;
+    width: 100vw;
+    height: auto;
+    margin: 0 auto;
+  }
+  .pfx-section-header h2 {
+    font-size: 21px;
+  }
+  .pfx-section-header p {
+    font-size: 13px;
+  }
+  .pfx-projects-section {
+    padding: 22px 4vw;
+  }
+  .pfx-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .pfx-project-card {
+    width: 100%;
+    min-width: 0;
+    box-shadow: 2px 2px 7px rgba(0,0,0,0.12);
+  }
+  .pfx-project-image {
+    height: 160px;
+    min-height: 80px;
+  }
+  .pfx-testimonials-section {
+    padding: 18px 0;
+    width: 100vw;
+  }
+  .pfx-testimonials-container {
+    padding: 0 5px;
+    margin-right: 0;
+    width: 100%;
+  }
+  .pfx-testimonials-carousel {
+    gap: 10px;
+    padding: 6px 0;
+  }
+  .pfx-testimonial-card {
+    width: 89vw;
+    padding: 12px 6px;
+    font-size: 12px;
+    min-width: 0;
+  }
+  .pfx-carousel-indicators {
+    gap: 6px;
+    margin-top: 11px;
+  }
+  .pfx-contact-section {
+    padding: 18px 3vw;
+    width: 100vw;
+    max-width: 100vw;
+  }
+  .pfx-contact-form,
+  .pfx-contact-card {
+    padding: 12px;
+    border-radius: 6px;
+  }
+  .pfx-form-group label,
+  .pfx-contact-item .pfx-label,
+  .pfx-contact-info-section h2,
+  .pfx-contact-form-section h2,
+  .pfx-footer-column h3 {
+    font-size: 16px;
+  }
+  .pfx-form-group input, .pfx-form-group textarea, .pfx-project-description, .pfx-testimonial-content,
+  .pfx-contact-item .pfx-value {
+    font-size: 12px;
+  }
+  .pfx-contact-info-section, .pfx-contact-form-section { width: 100%; min-width: 0;}
+  .pfx-footer-content {
+    padding: 22px 3vw 0;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .pfx-footer-logo {
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    height: auto;
+    gap: 14px;
+  }
+  .pfx-footer-image {
+    width: 60px;
+    height: auto;
+  }
+  .pfx-footer-brand-logo {
+    margin-left: 210px;
+    width: 90px;
+    height: 30px;
+    margin-bottom: 20px;
+  }
+  .pfx-footer-links {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .pfx-footer-column h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+  .pfx-footer-column ul li {
+    font-size: 13px;
+  }
+  .pfx-social-links {
+    gap: 9px;
+  }
+  .pfx-linkedin, .pfx-instagram, .pfx-facebook {
+    width: 70px;
+    height: 18px;
+  }
+  .pfx-footer-bottom {
+    margin-top: 8px;
+    padding: 9px 0;
+    font-size: 12px;
+  }
+  .pfx-copyright-icon {
+    font-size: 18px;
+  }
+  .pfx-modal-content {
+    padding: 1.5rem 0.8rem;
+    max-width: 98vw;
+  }
+  .pfx-close-btn {
+    font-size: 1.4rem;
+    top: 0.4rem;
+    right: 0.6rem;
+  }
+  #pfx-modal-body img { max-height: 150px;}
+}
+
+
+@media screen and (max-width: 767px) {
+  .pfx-banner-decor, .pfx-polygon-decor {
+    display: none !important;
+  }
+}
+.pfx-menu-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1002; 
+}
+.pfx-menu-btn .pfx-bar {
+  width: 28px;
+  height: 3px;
+  margin: 3px 0;
+  background: #000;
+  border-radius: 2px;
+  transition: 0.4s;
+}
+@media (max-width: 1024px) {
+  .pfx-menu-btn {
+    display: flex;
+  }
+  .pfx-nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(47, 122, 249, 0.08);
+  }
+  .pfx-nav-menu.pfx-active {
+    display: flex;
+  }
+  .pfx-navbar {
+    position: relative; 
+  }
+}

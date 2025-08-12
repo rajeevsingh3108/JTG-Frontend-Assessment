@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rayan Adlrdard - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="pfx-navbar">
+      <div>
+        <img class="pfx-logo" src="./assets/logo.png" alt="logo" />
+      </div>
+      <button class="pfx-menu-btn" id="pfx-menu-btn" aria-label="Toggle navigation">
+        <span class="pfx-bar"></span>
+        <span class="pfx-bar"></span>
+        <span class="pfx-bar"></span>
+      </button>
+      <nav class="pfx-nav-menu" id="pfx-nav-menu">
+        <a href="#pfx-home" class="pfx-nav-link pfx-active">Home</a>
+        <a href="#pfx-skills" class="pfx-nav-link">Skills</a>
+        <a href="#pfx-education" class="pfx-nav-link">Education</a>
+        <a href="#pfx-projects" class="pfx-nav-link">Projects</a>
+        <a href="#pfx-recommendations" class="pfx-nav-link">Recommendations</a>
+        <a href="#pfx-contact" class="pfx-nav-link">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="pfx-home" class="pfx-main-banner">
+      <div class="pfx-banner-decor">
+        <div class="pfx-decoration pfx-decoration-1"></div>
+        <div class="pfx-decoration pfx-decoration-2"></div>
+        <div class="pfx-decoration-square pfx-decoration-3"></div>
+        <div class="pfx-decoration pfx-decoration-5"></div>
+        <div class="pfx-decoration pfx-decoration-7"></div>
+        <div class="pfx-decoration-square pfx-decoration-6"></div>
+      </div>
+      <div class="pfx-banner-container">
+        <div class="pfx-banner-content">
+          <h1 class="pfx-banner-title">
+            I’m Rayan Adlrdard<br />
+            <span class="pfx-highlight pfx-banner-title">Front-end</span> Developer
+          </h1>
+          <p class="pfx-banner-desc">
+            Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Et,
+            Volutpat Feugiat Placerat Lobortis. Natoque Rutrum Semper Sed
+            Suspendisse Nunc Lectus.
+          </p>
+          <a class="pfx-btn" href="#pfx-contact"
+            ><button class="pfx-hire-btn">
+              HIRE ME <img src="./assets/hero_page/arrow.png" alt="arrow" /></button
+          ></a>
+        </div>
+        <div class="pfx-human-img">
+          <img src="./assets/hero_page/developer.png" alt="human-image" />
+        </div>
+      </div>
+      <div class="pfx-polygon-decor"></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="pfx-projects" class="pfx-projects-section">
+      <div class="pfx-section-header">
+        <h2>Projects</h2>
+        <p>
+          Amet Minim Mollit Non Deserunt Ullamco Est Sit Aliqua Dolor Do Amet
+          Sint. Velit Officia Consequat Duis Enim Velit Mollit. Lorem Ipsum
+        </p>
+      </div>
+      <div class="pfx-projects-grid" id="pfx-projects-grid">
+      </div>
+    </section>
+    <div id="pfx-project-modal" class="pfx-modal pfx-hidden">
+      <div class="pfx-modal-content">
+        <span id="pfx-close-modal" class="pfx-close-btn">&times;</span>
+        <div id="pfx-modal-body">
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="pfx-recommendations" class="pfx-testimonials-section">
+      <div class="pfx-section-header">
+        <h2 class="pfx-section-header h2">Recommendations</h2>
+        <p>
+          Amet Minim Mollit Non Deserunt Ullamco Est Sit Aliqua Dolor Do Amet
+          Sint. Velit Officia Consequat Duis Enim Velit Mollit. Lorem Ipsum
+        </p>
+      </div>
+      <div class="pfx-testimonials-container">
+        <button id="pfx-prev-btn" class="pfx-carousel-nav pfx-prev">‹</button>
+        <div class="pfx-testimonials-carousel" id="pfx-testimonials-carousel">
+        </div>
+        <button id="pfx-next-btn" class="pfx-carousel-nav pfx-next">›</button>
+        <div class="pfx-carousel-indicators" id="pfx-carousel-indicators"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="pfx-contact" class="pfx-contact-section">
+      <div class="pfx-contact-container">
+        <div class="pfx-contact-form-section">
+          <h2>Leave Me Your Info</h2>
+          <form class="pfx-contact-form" id="pfx-contact-form">
+            <div class="pfx-form-group">
+              <label>Your Full Name ( Required)</label>
+              <input type="text" required />
+            </div>
+            <div class="pfx-form-group">
+              <label>Your Email ( Required)</label>
+              <input type="email" required />
+            </div>
+            <div class="pfx-form-group">
+              <label>Subject</label>
+              <input type="text" />
+            </div>
+            <div class="pfx-form-group">
+              <label>Your Message</label>
+              <textarea rows="8"></textarea>
+            </div>
+            <button type="submit" class="pfx-submit-btn">SEND MESSAGE</button>
+          </form>
+        </div>
+        <div class="pfx-contact-info-section">
+          <h2>Contact Information</h2>
+          <div class="pfx-contact-cards" id="pfx-contact-cards">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pfx-footer">
+      <div class="pfx-footer-logo">
+        <img
+          class="pfx-footer-image"
+          src="./assets/footer/f1.png"
+          alt="footer-image-1"
+        />
+        <img
+          class="pfx-footer-image"
+          src="./assets/footer/f2.png"
+          alt="footer-image-2"
+        />
+        <img
+          class="pfx-footer-image"
+          src="./assets/footer/f3.png"
+          alt="footer-image-3"
+        />
+        <img
+          class="pfx-footer-image"
+          src="./assets/footer/f4.png"
+          alt="footer-image-4"
+        />
+      </div>
+      <div class="pfx-footer-content">
+        <div class="pfx-footer-logo-section">
+          <div>
+            <img class="pfx-footer-brand-logo" src="./assets/logo.png" alt="logo" />
+          </div>
+        </div>
+        <div class="pfx-footer-links">
+          <div class="pfx-rating-item">
+            <ul>
+              <img
+                class="pfx-rating-1"
+                src="./assets/footer/upwork.png"
+                alt="rating-image-1"
+              />
+              <p>4.5/5 Rating On Lorem</p>
+              <img
+                class="pfx-rating-2"
+                src="./assets/footer/dribble.png"
+                alt="rating-image-2"
+              />
+              <p>9/10 Rating On Ipsum</p>
+              <img
+                class="pfx-rating-3"
+                src="./assets/footer/fiverr.png"
+                alt="rating-image-3"
+              />
+              <p>4.5/5 Rating On Dorel</p>
+            </ul>
+          </div>
+          <div class="pfx-footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#pfx-home">Home</a></li>
+              <li><a href="#pfx-skills">Skills</a></li>
+              <li><a href="#pfx-education">Education</a></li>
+              <li><a href="#pfx-projects">Projects</a></li>
+              <li><a href="#pfx-recommendations">Recommendations</a></li>
+            </ul>
+          </div>
+          <div class="pfx-footer-column">
+            <h3>Portfolio</h3>
+            <ul>
+              <li>Frontend Development</li>
+              <li>Backend Development</li>
+              <li>Website Design</li>
+              <li>Machine Learning</li>
+              <li>Problem Solving & DSA</li>
+            </ul>
+          </div>
+          <div class="pfx-footer-column">
+            <h3>Connect</h3>
+            <div class="pfx-social-links">
+              <img
+                class="pfx-linkedin"
+                src="./assets/footer/linkedin.png"
+                alt="linkedin-image"
+              />
+              <img
+                class="pfx-instagram"
+                src="./assets/footer/instagram.png"
+                alt="instagram-image"
+              />
+              <img
+                class="pfx-facebook"
+                src="./assets/footer/facebook.png"
+                alt="facebook-image"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pfx-footer-bottom">
+        <span class="pfx-copyright-icon">©</span>
+        <span>2024 Copyright, All Right Reserved</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
